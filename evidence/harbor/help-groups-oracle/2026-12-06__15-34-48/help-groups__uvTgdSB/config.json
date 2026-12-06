@@ -1,0 +1,12 @@
+{
+    "task": {
+        "path": "D:\\innodata-hack\\tasks\\help-groups"
+    },
+    "trial_name": "help-groups__uvTgdSB",
+    "trials_dir": "D:\\innodata-hack\\evidence\\harbor\\help-groups-oracle\\2026-12-06__15-34-48",
+    "environment": {
+        "type": "docker",
+        "delete": false
+    },
+    "job_id": "ac0325e8-9ade-4a69-864e-61e94b22424c"
+}

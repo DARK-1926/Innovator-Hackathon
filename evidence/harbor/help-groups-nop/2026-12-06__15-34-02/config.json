@@ -1,0 +1,17 @@
+{
+    "jobs_dir": "D:\\innodata-hack\\evidence\\harbor\\help-groups-nop",
+    "environment": {
+        "type": "docker",
+        "delete": false
+    },
+    "agents": [
+        {
+            "name": "nop"
+        }
+    ],
+    "tasks": [
+        {
+            "path": "D:\\innodata-hack\\tasks\\help-groups"
+        }
+    ]
+}

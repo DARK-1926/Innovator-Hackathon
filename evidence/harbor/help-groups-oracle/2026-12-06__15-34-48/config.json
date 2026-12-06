@@ -1,0 +1,12 @@
+{
+    "jobs_dir": "D:\\innodata-hack\\evidence\\harbor\\help-groups-oracle",
+    "environment": {
+        "type": "docker",
+        "delete": false
+    },
+    "tasks": [
+        {
+            "path": "D:\\innodata-hack\\tasks\\help-groups"
+        }
+    ]
+}

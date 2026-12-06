@@ -17,3 +17,7 @@ demo/recordings/
 demo/failure.png
 .hackkit/worker-usage.json
 .hackkit/handoff/
+work/
+__pycache__/
+*.pyc
+evidence/harbor/*/*/*/agent/

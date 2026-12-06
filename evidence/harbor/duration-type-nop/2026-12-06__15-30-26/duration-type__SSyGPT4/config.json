@@ -1,0 +1,15 @@
+{
+    "task": {
+        "path": "D:\\innodata-hack\\tasks\\duration-type"
+    },
+    "trial_name": "duration-type__SSyGPT4",
+    "trials_dir": "D:\\innodata-hack\\evidence\\harbor\\duration-type-nop\\2026-12-06__15-30-26",
+    "agent": {
+        "name": "nop"
+    },
+    "environment": {
+        "type": "docker",
+        "delete": false
+    },
+    "job_id": "ab743bc6-018d-4d85-935b-96fa39b080d7"
+}

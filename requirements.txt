@@ -1,0 +1,2 @@
+# pipeline itself uses only the standard library; Harbor + Docker do the heavy lifting
+harbor==0.25.*

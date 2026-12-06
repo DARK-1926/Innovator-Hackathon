@@ -1,0 +1,18 @@
+{
+    "job_name": "2026-12-06__15-26-51",
+    "jobs_dir": "D:\\innodata-hack\\evidence\\harbor\\command-aliases-nop",
+    "environment": {
+        "type": "docker",
+        "delete": false
+    },
+    "agents": [
+        {
+            "name": "nop"
+        }
+    ],
+    "tasks": [
+        {
+            "path": "D:\\innodata-hack\\tasks\\command-aliases"
+        }
+    ]
+}
