@@ -1,0 +1,15 @@
+{
+    "task": {
+        "path": "D:\\innodata-hack\\tasks\\result-assertion-helpers"
+    },
+    "trial_name": "result-assertion-helpers__LoroWXm",
+    "trials_dir": "D:\\innodata-hack\\evidence\\harbor\\result-assertion-helpers-nop\\2026-12-06__16-14-10",
+    "agent": {
+        "name": "nop"
+    },
+    "environment": {
+        "type": "docker",
+        "delete": false
+    },
+    "job_id": "9b097094-0bca-4cdb-97a2-f731b9b85060"
+}

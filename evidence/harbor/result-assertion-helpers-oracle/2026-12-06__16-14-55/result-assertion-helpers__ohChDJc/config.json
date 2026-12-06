@@ -1,0 +1,12 @@
+{
+    "task": {
+        "path": "D:\\innodata-hack\\tasks\\result-assertion-helpers"
+    },
+    "trial_name": "result-assertion-helpers__ohChDJc",
+    "trials_dir": "D:\\innodata-hack\\evidence\\harbor\\result-assertion-helpers-oracle\\2026-12-06__16-14-55",
+    "environment": {
+        "type": "docker",
+        "delete": false
+    },
+    "job_id": "0f8e2b29-1177-464a-8c2d-1f50a9208afe"
+}

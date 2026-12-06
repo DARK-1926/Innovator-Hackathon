@@ -1,6 +1,6 @@
 # What only you must do by hand
 
-1. **Cover slide**: open `deck/build_deck.py`, replace `[TEAM NAME]` and `[YOUR NAME]`, then run:
+1. **Cover slide**: done (team Kasukabe Defence Force, leader Mohit Kumar); rebuilt automatically from `deck/build_deck.py`.
    `python deck/build_deck.py`, then export with the deck-builder scripts (see README of the skill) or open
    `deck/SeamForge_deck.pptx` in PowerPoint and edit the two fields directly, then File > Export > PDF (keep < 5 MB; it is ~0.5 MB).
 2. **Record the demo video** with `docs/demo-script.md`; upload (unlisted YouTube / Drive link).

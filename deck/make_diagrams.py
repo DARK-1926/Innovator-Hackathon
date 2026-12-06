@@ -38,7 +38,7 @@ def flow():
         arrow(ax, 0.15 + 2.2 + 2.45 * i + 0.03, 1.85, 0.15 + 2.45 * (i + 1) - 0.03, 1.85)
     arrow(ax, 8.0, 1.05, 3.5, 1.05, color=AMBER, rad=-0.25)
     ax.text(5.75, -0.15, "repair loop: failures go back to the model (max 3 tries)", ha="center", color=AMBER, fontsize=12, fontweight="bold")
-    ax.text(5, 3.1, "SeamForge: one reusable strategy, 5 distinct validated tasks", ha="center", color=INK, fontsize=14, fontweight="bold")
+    ax.text(5, 3.1, "SeamForge: one reusable strategy, many validated tasks", ha="center", color=INK, fontsize=14, fontweight="bold")
     fig.savefig(OUT / "flow.png", bbox_inches="tight", facecolor=WHITE); plt.close(fig)
 
 

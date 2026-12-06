@@ -64,7 +64,7 @@ def alignment(task_id):
     names = set(re.findall(r"click\.([A-Za-z_]\w*)", tests))
     # public API that already exists in click (used as scaffolding by the tests)
     scaffold = {"command", "group", "option", "argument", "echo", "style", "Context", "Group", "Option",
-                "BadParameter", "UsageError", "testing", "types", "Command", "Argument", "Path"}
+                "BadParameter", "UsageError", "testing", "types", "Command", "Argument", "Path", "get_current_context", "prompt", "confirm", "Choice"}
     kwargs = set(re.findall(r"\b(conflicts_with|requires|help_group|aliases|align|gap|separator)\b", tests))
     missing = sorted(n for n in (names - scaffold) | kwargs if n not in instr)
     return {"undocumented_names": missing, "ok": not missing}

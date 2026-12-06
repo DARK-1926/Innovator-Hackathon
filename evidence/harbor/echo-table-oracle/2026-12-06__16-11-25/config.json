@@ -1,0 +1,13 @@
+{
+    "job_name": "2026-12-06__16-11-25",
+    "jobs_dir": "D:\\innodata-hack\\evidence\\harbor\\echo-table-oracle",
+    "environment": {
+        "type": "docker",
+        "delete": false
+    },
+    "tasks": [
+        {
+            "path": "D:\\innodata-hack\\tasks\\echo-table"
+        }
+    ]
+}

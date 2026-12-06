@@ -2,6 +2,51 @@
  "base_tag": "8.5.1",
  "base_commit": "cf19179e8e2fd54c601378cec9e0d21bb12b6fb1",
  "tasks": {
+  "click-result-prompts": {
+   "stats": {
+    "patch_added_lines": 13,
+    "files_touched": 1,
+    "requirements": 9,
+    "instruction_words": 289,
+    "f2p": 11,
+    "p2p": 2434
+   },
+   "novelty": {
+    "upstream_ref": "origin/main@08b803c",
+    "symbol_hits": {
+     "Result.prompts": 0,
+     "Result.has_prompt": 0,
+     "_prompts": 0
+    },
+    "absent_upstream": true
+   },
+   "alignment": {
+    "undocumented_names": [],
+    "ok": true
+   },
+   "harbor_nop": 0.0,
+   "harbor_oracle": 1.0,
+   "nop_detail": {
+    "reward": 0.0,
+    "f2p_passed": 0,
+    "f2p_total": 11,
+    "p2p_failed": [],
+    "p2p_failed_count": 0
+   },
+   "oracle_detail": {
+    "reward": 1.0,
+    "f2p_passed": 11,
+    "f2p_total": 11,
+    "p2p_failed": [],
+    "p2p_failed_count": 0
+   },
+   "mutation": {
+    "total": 9,
+    "killed": 9,
+    "kill_rate": 1.0,
+    "survivors": []
+   }
+  },
   "command-aliases": {
    "stats": {
     "patch_added_lines": 30,
@@ -236,38 +281,109 @@
     "kill_rate": 1.0,
     "survivors": []
    }
+  },
+  "result-assertion-helpers": {
+   "stats": {
+    "patch_added_lines": 64,
+    "files_touched": 1,
+    "requirements": 6,
+    "instruction_words": 300,
+    "f2p": 12,
+    "p2p": 2434
+   },
+   "novelty": {
+    "upstream_ref": "origin/main@08b803c",
+    "symbol_hits": {
+     "assert_success": 0,
+     "assert_failure": 0,
+     "assert_output_contains": 0
+    },
+    "absent_upstream": true
+   },
+   "alignment": {
+    "undocumented_names": [],
+    "ok": true
+   },
+   "harbor_nop": 0.0,
+   "harbor_oracle": 1.0,
+   "nop_detail": {
+    "reward": 0.0,
+    "f2p_passed": 0,
+    "f2p_total": 12,
+    "p2p_failed": [],
+    "p2p_failed_count": 0
+   },
+   "oracle_detail": {
+    "reward": 1.0,
+    "f2p_passed": 12,
+    "f2p_total": 12,
+    "p2p_failed": [],
+    "p2p_failed_count": 0
+   },
+   "mutation": {
+    "total": 14,
+    "killed": 14,
+    "kill_rate": 1.0,
+    "survivors": []
+   }
   }
  },
  "cross_matrix": {
-  "command-aliases": {
+  "click-result-prompts": {
+   "command-aliases": 0,
    "conflicting-options": 0,
    "duration-type": 0,
    "echo-table": 0,
-   "help-groups": 0
+   "help-groups": 0,
+   "result-assertion-helpers": 0
+  },
+  "command-aliases": {
+   "click-result-prompts": 0,
+   "conflicting-options": 0,
+   "duration-type": 0,
+   "echo-table": 0,
+   "help-groups": 0,
+   "result-assertion-helpers": 0
   },
   "conflicting-options": {
+   "click-result-prompts": 0,
    "command-aliases": 0,
    "duration-type": 0,
    "echo-table": 0,
-   "help-groups": 0
+   "help-groups": 0,
+   "result-assertion-helpers": 0
   },
   "duration-type": {
+   "click-result-prompts": 0,
    "command-aliases": 0,
    "conflicting-options": 0,
    "echo-table": 0,
-   "help-groups": 0
+   "help-groups": 0,
+   "result-assertion-helpers": 0
   },
   "echo-table": {
+   "click-result-prompts": 0,
    "command-aliases": 0,
    "conflicting-options": 0,
    "duration-type": 0,
-   "help-groups": 0
+   "help-groups": 0,
+   "result-assertion-helpers": 0
   },
   "help-groups": {
+   "click-result-prompts": 0,
    "command-aliases": 0,
    "conflicting-options": 0,
    "duration-type": 0,
-   "echo-table": 0
+   "echo-table": 0,
+   "result-assertion-helpers": 0
+  },
+  "result-assertion-helpers": {
+   "click-result-prompts": 0,
+   "command-aliases": 0,
+   "conflicting-options": 0,
+   "duration-type": 0,
+   "echo-table": 0,
+   "help-groups": 0
   }
  }
 }
