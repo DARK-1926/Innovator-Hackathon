@@ -1,0 +1,1 @@
+{"id":"conflicting-options","title":"Add conflicts_with / requires option relations","family":"option-semantics","difficulty":"medium","feature_files":["tests/test_feature.py"],"novelty_symbols":["conflicts_with","_check_option_relations"]}

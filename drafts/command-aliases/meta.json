@@ -1,0 +1,1 @@
+{"id":"command-aliases","title":"Add command aliases to click groups","family":"command-routing","difficulty":"medium","feature_files":["tests/test_feature.py"],"novelty_symbols":["aliases"]}

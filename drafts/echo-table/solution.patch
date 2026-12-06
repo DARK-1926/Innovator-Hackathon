@@ -1,0 +1,84 @@
+diff --git a/src/click/__init__.py b/src/click/__init__.py
+index a34ab02..16bb66c 100644
+--- a/src/click/__init__.py
++++ b/src/click/__init__.py
+@@ -42,6 +42,7 @@ from .formatting import wrap_text as wrap_text
+ from .globals import get_current_context as get_current_context
+ from .termui import clear as clear
+ from .termui import confirm as confirm
++from .termui import echo_table as echo_table
+ from .termui import echo_via_pager as echo_via_pager
+ from .termui import edit as edit
+ from .termui import get_pager_file as get_pager_file
+diff --git a/src/click/termui.py b/src/click/termui.py
+index 8fe0085..5e8c92e4 100644
+--- a/src/click/termui.py
++++ b/src/click/termui.py
+@@ -638,6 +638,67 @@ def _interpret_color(color: int | tuple[int, int, int] | str, offset: int = 0) -
+     raise ValueError(_("Unknown color {colour!r}").format(colour=color))
+ 
+ 
++def echo_table(
++    rows: cabc.Iterable[cabc.Iterable[t.Any]],
++    headers: cabc.Sequence[t.Any] | None = None,
++    *,
++    align: cabc.Sequence[str] | str | None = None,
++    gap: int = 2,
++    separator: str = "-",
++    file: t.IO[t.Any] | None = None,
++    err: bool = False,
++    color: bool | None = None,
++) -> None:
++    """Print rows as an aligned plain-text table.
++
++    Cells are converted with :func:`str` (``None`` becomes an empty string),
++    columns are as wide as their widest cell (ANSI styles are not counted)
++    and are separated by ``gap`` spaces. When ``headers`` is given a header
++    line and a line of ``separator`` characters are printed first. Short rows
++    are padded with empty cells. Trailing whitespace is removed from every
++    line, and nothing is printed when there are no rows and no headers.
++
++    :param align: Per-column alignment, a sequence or string of ``"l"``
++        (left, the default), ``"r"`` (right) or ``"c"`` (center).
++        Missing entries mean ``"l"``. Anything else raises
++        :exc:`ValueError`.
++    """
++    body = [["" if c is None else str(c) for c in row] for row in rows]
++    head = None if headers is None else ["" if c is None else str(c) for c in headers]
++    table = ([head] if head is not None else []) + body
++    if not table:
++        return
++
++    ncols = max(len(r) for r in table)
++    modes = list(align or ())
++    for mode in modes:
++        if mode not in ("l", "r", "c"):
++            raise ValueError(f"Invalid alignment {mode!r}, expected 'l', 'r' or 'c'.")
++    modes += ["l"] * (ncols - len(modes))
++    table = [r + [""] * (ncols - len(r)) for r in table]
++    widths = [max(len(strip_ansi(r[i])) for r in table) for i in range(ncols)]
++
++    def fmt(row: list[str]) -> str:
++        cells = []
++        for i, cell in enumerate(row):
++            pad = widths[i] - len(strip_ansi(cell))
++            if modes[i] == "r":
++                cells.append(" " * pad + cell)
++            elif modes[i] == "c":
++                cells.append(" " * (pad // 2) + cell + " " * (pad - pad // 2))
++            else:
++                cells.append(cell + " " * pad)
++        return (" " * gap).join(cells).rstrip()
++
++    lines = []
++    if head is not None:
++        lines.append(fmt(table[0]))
++        lines.append(fmt([separator * w for w in widths]))
++        table = table[1:]
++    lines.extend(fmt(r) for r in table)
++    echo("\n".join(lines), file=file, err=err, color=color)
++
++
+ def style(
+     text: t.Any,
+     fg: int | tuple[int, int, int] | str | None = None,

@@ -1,0 +1,15 @@
+{
+    "task": {
+        "path": "tasks\\duration-type"
+    },
+    "trial_name": "duration-type__jfCdEbY",
+    "trials_dir": "evidence\\harbor\\duration-nop\\2026-12-06__15-17-35",
+    "agent": {
+        "name": "nop"
+    },
+    "environment": {
+        "type": "docker",
+        "delete": false
+    },
+    "job_id": "1d856aba-3f29-4ec9-822f-971f195aaf2f"
+}

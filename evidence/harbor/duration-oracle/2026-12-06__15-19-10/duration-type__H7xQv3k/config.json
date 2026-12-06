@@ -1,0 +1,12 @@
+{
+    "task": {
+        "path": "tasks\\duration-type"
+    },
+    "trial_name": "duration-type__H7xQv3k",
+    "trials_dir": "evidence\\harbor\\duration-oracle\\2026-12-06__15-19-10",
+    "environment": {
+        "type": "docker",
+        "delete": false
+    },
+    "job_id": "07befee4-8cdc-4eda-b0f3-d53c818911ac"
+}

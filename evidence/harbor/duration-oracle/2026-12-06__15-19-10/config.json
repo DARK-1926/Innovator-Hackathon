@@ -1,0 +1,13 @@
+{
+    "job_name": "2026-12-06__15-19-10",
+    "jobs_dir": "evidence\\harbor\\duration-oracle",
+    "environment": {
+        "type": "docker",
+        "delete": false
+    },
+    "tasks": [
+        {
+            "path": "tasks\\duration-type"
+        }
+    ]
+}

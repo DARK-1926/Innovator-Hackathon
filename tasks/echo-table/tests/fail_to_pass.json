@@ -1,0 +1,15 @@
+[
+ "tests/_feature/test_feature.py::test_align_right_and_center",
+ "tests/_feature/test_feature.py::test_ansi_kept_when_color_forced",
+ "tests/_feature/test_feature.py::test_ansi_width_ignored_and_stripped",
+ "tests/_feature/test_feature.py::test_basic_with_headers",
+ "tests/_feature/test_feature.py::test_centre_extra_space_goes_right",
+ "tests/_feature/test_feature.py::test_empty_cases",
+ "tests/_feature/test_feature.py::test_err_flag",
+ "tests/_feature/test_feature.py::test_gap_and_separator",
+ "tests/_feature/test_feature.py::test_invalid_align",
+ "tests/_feature/test_feature.py::test_iterables_and_non_strings",
+ "tests/_feature/test_feature.py::test_missing_align_entries_default_left",
+ "tests/_feature/test_feature.py::test_no_headers_left_aligned",
+ "tests/_feature/test_feature.py::test_none_and_short_rows"
+]

@@ -1,0 +1,1 @@
+{"id":"echo-table","title":"Add click.echo_table() helper","family":"output-helper","difficulty":"medium","feature_files":["tests/test_feature.py"],"novelty_symbols":["echo_table"]}

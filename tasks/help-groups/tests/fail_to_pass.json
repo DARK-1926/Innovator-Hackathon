@@ -1,0 +1,8 @@
+[
+ "tests/_feature/test_feature.py::test_attribute",
+ "tests/_feature/test_feature.py::test_group_command_places_sections_before_commands",
+ "tests/_feature/test_feature.py::test_group_members_and_declaration_order",
+ "tests/_feature/test_feature.py::test_hidden_options_do_not_create_sections",
+ "tests/_feature/test_feature.py::test_section_formatting_matches_options",
+ "tests/_feature/test_feature.py::test_sections_and_order"
+]

@@ -1,0 +1,3 @@
+{"id":"duration-type","title":"Add click.DURATION parameter type","family":"param-type","difficulty":"medium",
+ "feature_files":["tests/test_feature.py"],
+ "novelty_symbols":["DURATION","DurationParamType"]}

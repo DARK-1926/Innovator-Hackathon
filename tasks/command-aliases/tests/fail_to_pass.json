@@ -1,0 +1,12 @@
+[
+ "tests/_feature/test_feature.py::test_add_command_aliases_argument",
+ "tests/_feature/test_feature.py::test_alias_equal_to_own_name_rejected",
+ "tests/_feature/test_feature.py::test_alias_runs_same_command",
+ "tests/_feature/test_feature.py::test_aliases_attribute_and_listing",
+ "tests/_feature/test_feature.py::test_commands_without_aliases_unchanged",
+ "tests/_feature/test_feature.py::test_conflicts_raise_and_leave_group_unchanged",
+ "tests/_feature/test_feature.py::test_get_command_returns_same_object",
+ "tests/_feature/test_feature.py::test_group_decorator_aliases_and_nesting",
+ "tests/_feature/test_feature.py::test_help_shows_aliases_in_order",
+ "tests/_feature/test_feature.py::test_unknown_command_still_errors"
+]

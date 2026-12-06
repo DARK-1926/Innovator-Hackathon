@@ -1,0 +1,22 @@
+[
+ "tests/_feature/test_feature.py::test_duration_converts[0s-expected9]",
+ "tests/_feature/test_feature.py::test_duration_converts[1.5h-expected6]",
+ "tests/_feature/test_feature.py::test_duration_converts[1H 30M-expected8]",
+ "tests/_feature/test_feature.py::test_duration_converts[1h30m-expected3]",
+ "tests/_feature/test_feature.py::test_duration_converts[1w 2d-expected5]",
+ "tests/_feature/test_feature.py::test_duration_converts[2d4h-expected4]",
+ "tests/_feature/test_feature.py::test_duration_converts[30m1h-expected7]",
+ "tests/_feature/test_feature.py::test_duration_converts[5m-expected2]",
+ "tests/_feature/test_feature.py::test_duration_converts[90-expected0]",
+ "tests/_feature/test_feature.py::test_duration_converts[90s-expected1]",
+ "tests/_feature/test_feature.py::test_duration_in_option",
+ "tests/_feature/test_feature.py::test_duration_passthrough_and_identity",
+ "tests/_feature/test_feature.py::test_duration_rejects[--1h]",
+ "tests/_feature/test_feature.py::test_duration_rejects[1h 30]",
+ "tests/_feature/test_feature.py::test_duration_rejects[1h!]",
+ "tests/_feature/test_feature.py::test_duration_rejects[1h30]",
+ "tests/_feature/test_feature.py::test_duration_rejects[5x]",
+ "tests/_feature/test_feature.py::test_duration_rejects[]",
+ "tests/_feature/test_feature.py::test_duration_rejects[abc]",
+ "tests/_feature/test_feature.py::test_duration_rejects[h]"
+]

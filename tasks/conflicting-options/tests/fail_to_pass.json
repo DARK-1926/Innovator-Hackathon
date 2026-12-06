@@ -1,0 +1,12 @@
+[
+ "tests/_feature/test_feature.py::test_attributes_stored_as_tuples",
+ "tests/_feature/test_feature.py::test_conflict_detected",
+ "tests/_feature/test_feature.py::test_conflict_detected_with_reversed_order",
+ "tests/_feature/test_feature.py::test_default_and_envvar_do_not_trigger_or_satisfy",
+ "tests/_feature/test_feature.py::test_envvar_does_not_satisfy_requires",
+ "tests/_feature/test_feature.py::test_inside_group_and_resilient_parsing",
+ "tests/_feature/test_feature.py::test_requires_missing",
+ "tests/_feature/test_feature.py::test_requires_satisfied",
+ "tests/_feature/test_feature.py::test_single_option_allowed",
+ "tests/_feature/test_feature.py::test_unknown_names"
+]

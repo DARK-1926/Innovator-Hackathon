@@ -1,0 +1,1 @@
+{"id":"help-groups","title":"Add help_group sections for options in --help","family":"help-formatting","difficulty":"easy","feature_files":["tests/test_feature.py"],"novelty_symbols":["help_group"]}
