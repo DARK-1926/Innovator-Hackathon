@@ -102,7 +102,7 @@ def generate(family, attempts=3):
             (C.EVIDENCE / "generate-last-response.txt").write_text(raw, encoding="utf-8")
             spec = parse_json(raw)
             spec["family"] = family
-            spec["id"] = re.sub(r"[^a-z0-9-]", "-", spec["id"].lower())
+            spec["id"] = re.sub(r"-+", "-", re.sub(r"[^a-z0-9-]", "-", (spec.get("id") or spec["title"]).lower())).strip("-")[:40]
             patch = apply_edits(spec["edits"])
             write_draft(spec, patch)
             render.render(spec["id"])
