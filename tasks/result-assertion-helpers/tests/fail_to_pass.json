@@ -1,0 +1,14 @@
+[
+ "tests/_feature/test_feature.py::test_assert_failure_any_nonzero",
+ "tests/_feature/test_feature.py::test_assert_failure_on_success_raises",
+ "tests/_feature/test_feature.py::test_assert_failure_on_unhandled_exception",
+ "tests/_feature/test_feature.py::test_assert_failure_specific_code",
+ "tests/_feature/test_feature.py::test_assert_output_contains_pass",
+ "tests/_feature/test_feature.py::test_assert_output_contains_reports_first_missing",
+ "tests/_feature/test_feature.py::test_assert_success_failure_message",
+ "tests/_feature/test_feature.py::test_assert_success_returns_self",
+ "tests/_feature/test_feature.py::test_chaining",
+ "tests/_feature/test_feature.py::test_output_lines_basic",
+ "tests/_feature/test_feature.py::test_output_lines_empty",
+ "tests/_feature/test_feature.py::test_output_lines_includes_stderr"
+]

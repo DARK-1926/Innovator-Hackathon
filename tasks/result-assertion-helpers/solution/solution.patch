@@ -1,0 +1,75 @@
+diff --git a/src/click/testing.py b/src/click/testing.py
+index 58696e9..2fedcab 100644
+--- a/src/click/testing.py
++++ b/src/click/testing.py
+@@ -309,6 +309,70 @@ class Result:
+             "\r\n", "\n"
+         )
+ 
++    @property
++    def output_lines(self) -> list[str]:
++        """The terminal output split into lines, as the user would see it.
++
++        .. versionadded:: 8.6
++        """
++        return self.output.splitlines()
++
++    def assert_success(self) -> Result:
++        """Assert that the command exited with code 0 and return ``self``.
++
++        :raises AssertionError: If the exit code is not 0. The message
++            includes the captured output.
++
++        .. versionadded:: 8.6
++        """
++        if self.exit_code != 0:
++            raise AssertionError(
++                f"expected exit code 0, got {self.exit_code}\n{self.output}"
++            )
++
++        return self
++
++    def assert_failure(self, exit_code: int | None = None) -> Result:
++        """Assert that the command failed and return ``self``.
++
++        :param exit_code: If given, the exit code must equal this value.
++            Otherwise any non-zero exit code is accepted.
++        :raises AssertionError: If the expectation is not met. The message
++            includes the captured output.
++
++        .. versionadded:: 8.6
++        """
++        if exit_code is None:
++            if self.exit_code == 0:
++                raise AssertionError(
++                    f"expected a non-zero exit code, got 0\n{self.output}"
++                )
++        elif self.exit_code != exit_code:
++            raise AssertionError(
++                f"expected exit code {exit_code}, got {self.exit_code}\n{self.output}"
++            )
++
++        return self
++
++    def assert_output_contains(self, *fragments: str) -> Result:
++        """Assert that every fragment appears in :attr:`output` and return
++        ``self``.
++
++        :raises AssertionError: At the first missing fragment. The message
++            includes the captured output.
++
++        .. versionadded:: 8.6
++        """
++        output = self.output
++
++        for fragment in fragments:
++            if fragment not in output:
++                raise AssertionError(
++                    f"output does not contain {fragment!r}\n{output}"
++                )
++
++        return self
++
+     def __repr__(self) -> str:
+         exc_str = repr(self.exception) if self.exception else "okay"
+         return f"<{type(self).__name__} {exc_str}>"

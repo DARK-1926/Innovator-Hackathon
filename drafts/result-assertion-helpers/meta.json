@@ -1,0 +1,1 @@
+{"id": "result-assertion-helpers", "title": "Add assertion helpers and output_lines to click.testing.Result", "family": "testing-utility", "difficulty": "easy", "feature_files": ["tests/test_feature.py"], "novelty_symbols": ["assert_success", "assert_failure", "assert_output_contains"], "generated_by": "claude"}
