@@ -1,0 +1,1 @@
+{"id": "click-result-prompts", "title": "Record prompts shown to the user in CliRunner results", "family": "testing-utility", "difficulty": "medium", "feature_files": ["tests/test_feature.py"], "novelty_symbols": ["Result.prompts", "Result.has_prompt", "_prompts"], "generated_by": "claude"}
