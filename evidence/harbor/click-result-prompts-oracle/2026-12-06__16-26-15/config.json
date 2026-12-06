@@ -1,0 +1,13 @@
+{
+    "job_name": "2026-12-06__16-26-15",
+    "jobs_dir": "D:\\innodata-hack\\evidence\\harbor\\click-result-prompts-oracle",
+    "environment": {
+        "type": "docker",
+        "delete": false
+    },
+    "tasks": [
+        {
+            "path": "D:\\innodata-hack\\tasks\\click-result-prompts"
+        }
+    ]
+}

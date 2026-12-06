@@ -1,0 +1,15 @@
+{
+    "task": {
+        "path": "D:\\innodata-hack\\tasks\\conflicting-options"
+    },
+    "trial_name": "conflicting-options__ABG4UuQ",
+    "trials_dir": "D:\\innodata-hack\\evidence\\harbor\\conflicting-options-nop\\2026-12-06__16-28-54",
+    "agent": {
+        "name": "nop"
+    },
+    "environment": {
+        "type": "docker",
+        "delete": false
+    },
+    "job_id": "cf8d9ae4-77bb-4030-a220-3fd2c0245772"
+}

@@ -3,7 +3,7 @@
 mkdir -p /logs/verifier
 cd /app
 # integrity: discard anything the solver did to the existing test tree (conftest, config, new test files)
-git checkout -q cf19179e8e2fd54c601378cec9e0d21bb12b6fb1 -- tests pytest.ini pyproject.toml tox.ini setup.cfg 2>/dev/null || git checkout -q cf19179e8e2fd54c601378cec9e0d21bb12b6fb1 -- tests
+git checkout -q cf19179e8e2fd54c601378cec9e0d21bb12b6fb1 -- tests pyproject.toml
 git clean -fdq tests
 rm -rf tests/_feature && mkdir -p tests/_feature && cp /tests/feature/*.py tests/_feature/
 OUTCOMES_FILE=/tmp/outcomes.json PYTHONPATH=/tests pytest -q -p outcomes_plugin -p no:cacheprovider \

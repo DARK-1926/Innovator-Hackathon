@@ -1,0 +1,15 @@
+{
+    "task": {
+        "path": "D:\\innodata-hack\\tasks\\echo-table"
+    },
+    "trial_name": "echo-table__6xVZ2U7",
+    "trials_dir": "D:\\innodata-hack\\evidence\\harbor\\echo-table-nop\\2026-12-06__16-32-25",
+    "agent": {
+        "name": "nop"
+    },
+    "environment": {
+        "type": "docker",
+        "delete": false
+    },
+    "job_id": "245b7152-eb98-404e-9ef6-e285d6a150b8"
+}

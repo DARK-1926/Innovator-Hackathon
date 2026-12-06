@@ -14,7 +14,7 @@ Prerequisites: Docker running, git, Python 3.12+ and `pip install "harbor==0.25.
 ```powershell
 python -m factory all        # render all 7 tasks, run Harbor nop + oracle, mutation, cross-task, novelty checks
 ```
-`run.ps1` / `run.sh` do the same and print the scorecard. It needs **no API key**. Expect 20-30 minutes
+`run.ps1` / `run.sh` do the same and print the scorecard. It needs **no API key**. Measured: about 16 minutes for all 7 tasks
 (Docker builds and 10 Harbor runs). Other commands:
 
 | command | what it does |

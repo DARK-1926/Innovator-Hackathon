@@ -1,0 +1,17 @@
+{
+    "jobs_dir": "D:\\innodata-hack\\evidence\\harbor\\click-result-prompts-nop",
+    "environment": {
+        "type": "docker",
+        "delete": false
+    },
+    "agents": [
+        {
+            "name": "nop"
+        }
+    ],
+    "tasks": [
+        {
+            "path": "D:\\innodata-hack\\tasks\\click-result-prompts"
+        }
+    ]
+}

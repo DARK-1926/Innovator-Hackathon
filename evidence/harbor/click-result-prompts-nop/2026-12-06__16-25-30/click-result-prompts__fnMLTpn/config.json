@@ -1,0 +1,15 @@
+{
+    "task": {
+        "path": "D:\\innodata-hack\\tasks\\click-result-prompts"
+    },
+    "trial_name": "click-result-prompts__fnMLTpn",
+    "trials_dir": "D:\\innodata-hack\\evidence\\harbor\\click-result-prompts-nop\\2026-12-06__16-25-30",
+    "agent": {
+        "name": "nop"
+    },
+    "environment": {
+        "type": "docker",
+        "delete": false
+    },
+    "job_id": "9bec713e-c234-480d-8b3a-f949c83628a6"
+}

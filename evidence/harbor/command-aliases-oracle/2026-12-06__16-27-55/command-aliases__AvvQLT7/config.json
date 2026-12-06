@@ -1,0 +1,12 @@
+{
+    "task": {
+        "path": "D:\\innodata-hack\\tasks\\command-aliases"
+    },
+    "trial_name": "command-aliases__AvvQLT7",
+    "trials_dir": "D:\\innodata-hack\\evidence\\harbor\\command-aliases-oracle\\2026-12-06__16-27-55",
+    "environment": {
+        "type": "docker",
+        "delete": false
+    },
+    "job_id": "4d5c94c4-2f4e-4e5f-a240-c1a4a8f36d7d"
+}

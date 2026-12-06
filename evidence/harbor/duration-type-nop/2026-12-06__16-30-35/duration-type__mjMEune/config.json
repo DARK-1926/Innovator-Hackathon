@@ -1,0 +1,15 @@
+{
+    "task": {
+        "path": "D:\\innodata-hack\\tasks\\duration-type"
+    },
+    "trial_name": "duration-type__mjMEune",
+    "trials_dir": "D:\\innodata-hack\\evidence\\harbor\\duration-type-nop\\2026-12-06__16-30-35",
+    "agent": {
+        "name": "nop"
+    },
+    "environment": {
+        "type": "docker",
+        "delete": false
+    },
+    "job_id": "dcf28959-2c87-45a2-aa59-0f7326bd202d"
+}

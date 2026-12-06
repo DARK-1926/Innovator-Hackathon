@@ -1,0 +1,13 @@
+{
+    "job_name": "2026-12-06__16-34-59",
+    "jobs_dir": "D:\\innodata-hack\\evidence\\harbor\\help-groups-oracle",
+    "environment": {
+        "type": "docker",
+        "delete": false
+    },
+    "tasks": [
+        {
+            "path": "D:\\innodata-hack\\tasks\\help-groups"
+        }
+    ]
+}

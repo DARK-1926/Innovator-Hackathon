@@ -1,0 +1,13 @@
+{
+    "job_name": "2026-12-06__16-27-55",
+    "jobs_dir": "D:\\innodata-hack\\evidence\\harbor\\command-aliases-oracle",
+    "environment": {
+        "type": "docker",
+        "delete": false
+    },
+    "tasks": [
+        {
+            "path": "D:\\innodata-hack\\tasks\\command-aliases"
+        }
+    ]
+}

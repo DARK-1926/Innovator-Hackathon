@@ -11,3 +11,7 @@
    repo link; video link; deck PDF `deck/SeamForge_deck.pdf`.
 6. Before submitting, do one clean-checkout test: clone your pushed repo into another folder and run `python -m factory all` (about 25 min).
 7. Kit change (`D:\Harness Hackathons\kit\packs\web\.claude\skills\deck-builder`) is NOT committed; say the word if you want it committed.
+8. **Before you push**: every commit I made is authored as `mohit <your Gmail>`; that email becomes public once pushed. If you do not want that,
+   set your GitHub noreply address first: `git config user.email "<id>+<username>@users.noreply.github.com"` and rewrite the commits (ask me, I will do it).
+9. Leftover test folders `D:\fresh-clone-test-1` and `D:\fresh-clone-test-2` (fresh-clone checks) can be deleted by you.
+10. `harbor lint` reports one note per task, `shared-verifier`: our verifier runs the hidden tests inside the solver's own container (it must, to test their code), so `environment_mode = "shared"` is deliberate. Output is in `evidence/harbor-lint.txt`.

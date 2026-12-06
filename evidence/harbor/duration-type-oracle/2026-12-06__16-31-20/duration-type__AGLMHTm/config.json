@@ -1,0 +1,12 @@
+{
+    "task": {
+        "path": "D:\\innodata-hack\\tasks\\duration-type"
+    },
+    "trial_name": "duration-type__AGLMHTm",
+    "trials_dir": "D:\\innodata-hack\\evidence\\harbor\\duration-type-oracle\\2026-12-06__16-31-20",
+    "environment": {
+        "type": "docker",
+        "delete": false
+    },
+    "job_id": "65273d0a-830f-441f-b8c3-d0cb1b6eb077"
+}

@@ -1,0 +1,15 @@
+{
+    "task": {
+        "path": "D:\\innodata-hack\\tasks\\command-aliases"
+    },
+    "trial_name": "command-aliases__LRskapg",
+    "trials_dir": "D:\\innodata-hack\\evidence\\harbor\\command-aliases-nop\\2026-12-06__16-27-10",
+    "agent": {
+        "name": "nop"
+    },
+    "environment": {
+        "type": "docker",
+        "delete": false
+    },
+    "job_id": "d843f637-4c62-426b-b96c-07723f907212"
+}

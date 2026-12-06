@@ -1,0 +1,18 @@
+{
+    "job_name": "2026-12-06__16-34-14",
+    "jobs_dir": "D:\\innodata-hack\\evidence\\harbor\\help-groups-nop",
+    "environment": {
+        "type": "docker",
+        "delete": false
+    },
+    "agents": [
+        {
+            "name": "nop"
+        }
+    ],
+    "tasks": [
+        {
+            "path": "D:\\innodata-hack\\tasks\\help-groups"
+        }
+    ]
+}
