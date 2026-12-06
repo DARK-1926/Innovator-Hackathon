@@ -48,6 +48,12 @@ def scan():
     return seams
 
 
-def source_excerpt(family, max_chars=14000):
-    fname = FAMILIES[family][0]
-    return (CLONE / "src" / "click" / fname).read_text()[:max_chars]
+def source_excerpt(family, max_chars=45000):
+    """Source of the family's classes/functions (not the file head), so edits can target them exactly."""
+    fname, pred = FAMILIES[family]
+    text = (CLONE / "src" / "click" / fname).read_text()
+    if pred is None:
+        return text[:max_chars]
+    tree = ast.parse(text)
+    parts = [ast.get_source_segment(text, n) for n in tree.body if isinstance(n, ast.ClassDef) and pred(n.name)]
+    return chr(10).join(parts)[:max_chars]

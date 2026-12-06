@@ -5,4 +5,4 @@ WORKDIR /app
 RUN git clone -q __REPO_URL__ . \
     && git checkout -q __BASE_COMMIT__ \
     && test "$(git rev-parse HEAD)" = "__BASE_COMMIT__" \
-    && pip install -q -e . pytest
+    && pip install -q -e . pytest==9.2.0

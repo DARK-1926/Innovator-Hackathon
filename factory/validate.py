@@ -13,7 +13,7 @@ import tempfile
 from pathlib import Path
 
 from . import config as C
-from . import dockerx, mutate
+from . import analyze, dockerx, mutate
 
 CLONE = C.ROOT / "work" / "click"
 
@@ -100,6 +100,7 @@ def task_stats(task_id):
 
 def validate(ids, do_mutation=True, do_cross=True, do_harbor=True):
     C.EVIDENCE.mkdir(exist_ok=True)
+    analyze.bootstrap()  # work/click is git-ignored: fetch it on a fresh clone
     card = {"base_tag": C.BASE_TAG, "base_commit": C.BASE_COMMIT, "tasks": {}}
     for i in ids:
         row = {"stats": task_stats(i), "novelty": novelty(i), "alignment": alignment(i)}

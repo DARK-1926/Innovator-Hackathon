@@ -70,10 +70,10 @@ def apply_edits(edits):
     subprocess.run(["git", "-C", CLONE, "checkout", "-q", "--", "."], check=True)
     for e in edits:
         p = CLONE / e["file"]
-        s = p.read_text(newline="")
+        s = p.read_bytes().decode()
         if s.count(e["old"]) != 1:
             raise ValueError(f"edit target must match exactly once in {e['file']} (found {s.count(e['old'])}): {e['old'][:80]!r}")
-        p.write_text(s.replace(e["old"], e["new"]), newline="")
+        p.write_bytes(s.replace(e["old"], e["new"]).encode())
     patch = subprocess.run(["git", "-C", CLONE, "diff"], capture_output=True, text=True, encoding="utf-8").stdout
     subprocess.run(["git", "-C", CLONE, "checkout", "-q", "--", "."], check=True)
     return patch
@@ -98,7 +98,9 @@ def generate(family, attempts=3):
     feedback = ""
     for n in range(1, attempts + 1):
         try:
-            spec = parse_json(call_llm(prompt + feedback))
+            raw = call_llm(prompt + feedback)
+            (C.EVIDENCE / "generate-last-response.txt").write_text(raw, encoding="utf-8")
+            spec = parse_json(raw)
             spec["family"] = family
             spec["id"] = re.sub(r"[^a-z0-9-]", "-", spec["id"].lower())
             patch = apply_edits(spec["edits"])
@@ -106,7 +108,7 @@ def generate(family, attempts=3):
             render.render(spec["id"])
             print(f"generated {spec['id']} on attempt {n}")
             return spec["id"]
-        except (SystemExit, Exception) as e:  # feed the failure back to the model
-            feedback = f"\n\nYour previous attempt failed validation:\n{e}\nFix it and return the full JSON again."
+        except (SystemExit, Exception) as e:  # feed the failure back to the model (KeyError etc. included)
+            feedback = f"\n\nYour previous attempt failed validation: {type(e).__name__}: {e}\nReturn ONLY one JSON object with keys id, title, difficulty, novelty_symbols, instruction_md, edits, test_py. Fix it."
             print(f"attempt {n} failed: {str(e)[:300]}")
     raise SystemExit(f"could not generate a valid {family} task in {attempts} attempts")

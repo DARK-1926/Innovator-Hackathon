@@ -84,7 +84,7 @@ def render(draft_id):
     shutil.copy(draft / "solution.patch", out / "solution/solution.patch")
     w("solution/solve.sh", (dockerx.TEMPLATES / "solve.sh").read_text())
     for name in ("test.sh", "grade.py", "outcomes_plugin.py"):
-        w("tests/" + name, (dockerx.TEMPLATES / name).read_text())
+        w("tests/" + name, (dockerx.TEMPLATES / name).read_text().replace("__BASE_COMMIT__", C.BASE_COMMIT))
     for f in feat.glob("*.py"):
         shutil.copy(f, out / "tests/feature" / f.name)
     w("tests/fail_to_pass.json", json.dumps(f2p, indent=1))

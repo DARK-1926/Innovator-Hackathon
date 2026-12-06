@@ -1,0 +1,868 @@
+{
+ "param-type": {
+  "file": "src/click/types.py",
+  "items": [
+   {
+    "kind": "class",
+    "name": "ParamType",
+    "line": 65,
+    "methods": [
+     "to_info_dict",
+     "get_metavar",
+     "get_missing_message",
+     "convert",
+     "split_envvar_value",
+     "fail",
+     "shell_complete"
+    ]
+   },
+   {
+    "kind": "class",
+    "name": "CompositeParamType",
+    "line": 242,
+    "methods": [
+     "arity"
+    ]
+   },
+   {
+    "kind": "class",
+    "name": "FuncParamType",
+    "line": 264,
+    "methods": [
+     "to_info_dict",
+     "convert"
+    ]
+   },
+   {
+    "kind": "class",
+    "name": "UnprocessedParamType",
+    "line": 292,
+    "methods": [
+     "convert"
+    ]
+   },
+   {
+    "kind": "class",
+    "name": "StringParamType",
+    "line": 304,
+    "methods": [
+     "convert"
+    ]
+   },
+   {
+    "kind": "class",
+    "name": "Choice",
+    "line": 342,
+    "methods": [
+     "to_info_dict",
+     "_normalized_mapping",
+     "normalize_choice",
+     "get_metavar",
+     "get_missing_message",
+     "convert",
+     "get_invalid_choice_message",
+     "shell_complete"
+    ]
+   },
+   {
+    "kind": "class",
+    "name": "DateTime",
+    "line": 522,
+    "methods": [
+     "to_info_dict",
+     "get_metavar",
+     "_try_to_convert_date",
+     "convert"
+    ]
+   },
+   {
+    "kind": "class",
+    "name": "IntParamType",
+    "line": 736,
+    "methods": []
+   },
+   {
+    "kind": "class",
+    "name": "FloatParamType",
+    "line": 768,
+    "methods": []
+   },
+   {
+    "kind": "class",
+    "name": "BoolParamType",
+    "line": 819,
+    "methods": [
+     "str_to_bool",
+     "convert"
+    ]
+   },
+   {
+    "kind": "class",
+    "name": "File",
+    "line": 915,
+    "methods": [
+     "to_info_dict",
+     "resolve_lazy_flag",
+     "convert",
+     "shell_complete"
+    ]
+   },
+   {
+    "kind": "class",
+    "name": "Path",
+    "line": 1059,
+    "methods": [
+     "to_info_dict",
+     "coerce_path_result",
+     "convert",
+     "shell_complete"
+    ]
+   },
+   {
+    "kind": "class",
+    "name": "Tuple",
+    "line": 1258,
+    "methods": [
+     "to_info_dict",
+     "name",
+     "arity",
+     "convert"
+    ]
+   }
+  ]
+ },
+ "option-semantics": {
+  "file": "src/click/core.py",
+  "items": [
+   {
+    "kind": "class",
+    "name": "Parameter",
+    "line": 2209,
+    "methods": [
+     "_hide_unset",
+     "to_info_dict",
+     "_parse_decls",
+     "human_readable_name",
+     "make_metavar",
+     "get_default",
+     "get_default",
+     "get_default",
+     "add_to_parser",
+     "consume_value",
+     "type_cast_value",
+     "value_is_missing",
+     "process_value",
+     "resolve_envvar_value",
+     "value_from_envvar",
+     "handle_parse_result",
+     "get_help_record",
+     "get_usage_pieces",
+     "get_error_hint",
+     "shell_complete"
+    ]
+   },
+   {
+    "kind": "class",
+    "name": "Option",
+    "line": 2891,
+    "methods": [
+     "is_bool_flag",
+     "flag_activation_value",
+     "_infer_flag_kind",
+     "_pick_type",
+     "_resolve_lazy_default",
+     "_validate",
+     "to_info_dict",
+     "get_default",
+     "get_error_hint",
+     "_parse_decls",
+     "add_to_parser",
+     "get_help_spec",
+     "get_help_record",
+     "get_help_extra",
+     "prompt_for_value",
+     "resolve_envvar_value",
+     "value_from_envvar",
+     "consume_value",
+     "process_value"
+    ]
+   },
+   {
+    "kind": "class",
+    "name": "Argument",
+    "line": 3698,
+    "methods": [
+     "human_readable_name",
+     "make_metavar",
+     "_parse_decls",
+     "get_usage_pieces",
+     "get_help_record",
+     "get_error_hint",
+     "add_to_parser"
+    ]
+   }
+  ]
+ },
+ "command-routing": {
+  "file": "src/click/core.py",
+  "items": [
+   {
+    "kind": "class",
+    "name": "Context",
+    "line": 213,
+    "methods": [
+     "protected_args",
+     "to_info_dict",
+     "scope",
+     "meta",
+     "make_formatter",
+     "with_resource",
+     "call_on_close",
+     "close",
+     "_close_with_exception_info",
+     "command_path",
+     "find_root",
+     "find_object",
+     "ensure_object",
+     "_default_map_has",
+     "lookup_default",
+     "lookup_default",
+     "lookup_default",
+     "fail",
+     "abort",
+     "exit",
+     "get_usage",
+     "get_help",
+     "_make_sub_context",
+     "invoke",
+     "invoke"
+    ]
+   },
+   {
+    "kind": "class",
+    "name": "Command",
+    "line": 960,
+    "methods": [
+     "to_info_dict",
+     "get_usage",
+     "get_params",
+     "format_usage",
+     "collect_usage_pieces",
+     "get_help_option_names",
+     "get_help_option",
+     "make_parser",
+     "get_help",
+     "get_short_help_str",
+     "format_help",
+     "format_help_text",
+     "format_options",
+     "format_arguments",
+     "format_epilog",
+     "make_context",
+     "parse_args",
+     "invoke",
+     "shell_complete",
+     "main",
+     "main",
+     "main",
+     "_main_shell_completion"
+    ]
+   },
+   {
+    "kind": "class",
+    "name": "Group",
+    "line": 1671,
+    "methods": [
+     "to_info_dict",
+     "add_command",
+     "command",
+     "command",
+     "command",
+     "group",
+     "group",
+     "group",
+     "result_callback",
+     "get_command",
+     "list_commands",
+     "collect_usage_pieces",
+     "format_options",
+     "format_commands",
+     "parse_args",
+     "invoke",
+     "resolve_command",
+     "shell_complete"
+    ]
+   }
+  ]
+ },
+ "output-helper": {
+  "file": "src/click/termui.py",
+  "items": [
+   {
+    "kind": "function",
+    "name": "hidden_prompt_func",
+    "line": 79,
+    "args": [
+     "prompt"
+    ]
+   },
+   {
+    "kind": "function",
+    "name": "prompt",
+    "line": 139,
+    "args": [
+     "text",
+     "default",
+     "hide_input",
+     "confirmation_prompt",
+     "type",
+     "value_proc",
+     "prompt_suffix",
+     "show_default",
+     "err",
+     "show_choices"
+    ]
+   },
+   {
+    "kind": "function",
+    "name": "prompt",
+    "line": 154,
+    "args": [
+     "text",
+     "default",
+     "hide_input",
+     "confirmation_prompt",
+     "type",
+     "value_proc",
+     "prompt_suffix",
+     "show_default",
+     "err",
+     "show_choices"
+    ]
+   },
+   {
+    "kind": "function",
+    "name": "prompt",
+    "line": 168,
+    "args": [
+     "text",
+     "default",
+     "hide_input",
+     "confirmation_prompt",
+     "type",
+     "value_proc",
+     "prompt_suffix",
+     "show_default",
+     "err",
+     "show_choices"
+    ]
+   },
+   {
+    "kind": "function",
+    "name": "confirm",
+    "line": 289,
+    "args": [
+     "text",
+     "default",
+     "abort",
+     "prompt_suffix",
+     "show_default",
+     "err"
+    ]
+   },
+   {
+    "kind": "function",
+    "name": "get_pager_file",
+    "line": 348,
+    "args": [
+     "color"
+    ]
+   },
+   {
+    "kind": "function",
+    "name": "echo_via_pager",
+    "line": 367,
+    "args": [
+     "text_or_generator",
+     "color"
+    ]
+   },
+   {
+    "kind": "function",
+    "name": "progressbar",
+    "line": 403,
+    "args": [
+     "length",
+     "label",
+     "hidden",
+     "show_eta",
+     "show_percent",
+     "show_pos",
+     "fill_char",
+     "empty_char",
+     "bar_template",
+     "info_sep",
+     "width",
+     "file",
+     "color",
+     "update_min_steps"
+    ]
+   },
+   {
+    "kind": "function",
+    "name": "progressbar",
+    "line": 423,
+    "args": [
+     "iterable",
+     "length",
+     "label",
+     "hidden",
+     "show_eta",
+     "show_percent",
+     "show_pos",
+     "item_show_func",
+     "fill_char",
+     "empty_char",
+     "bar_template",
+     "info_sep",
+     "width",
+     "file",
+     "color",
+     "update_min_steps"
+    ]
+   },
+   {
+    "kind": "function",
+    "name": "progressbar",
+    "line": 443,
+    "args": [
+     "iterable",
+     "length",
+     "label",
+     "hidden",
+     "show_eta",
+     "show_percent",
+     "show_pos",
+     "item_show_func",
+     "fill_char",
+     "empty_char",
+     "bar_template",
+     "info_sep",
+     "width",
+     "file",
+     "color",
+     "update_min_steps"
+    ]
+   },
+   {
+    "kind": "function",
+    "name": "clear",
+    "line": 602,
+    "args": []
+   },
+   {
+    "kind": "function",
+    "name": "style",
+    "line": 641,
+    "args": [
+     "text",
+     "fg",
+     "bg",
+     "bold",
+     "dim",
+     "underline",
+     "overline",
+     "italic",
+     "blink",
+     "reverse",
+     "strikethrough",
+     "reset"
+    ]
+   },
+   {
+    "kind": "function",
+    "name": "unstyle",
+    "line": 768,
+    "args": [
+     "text"
+    ]
+   },
+   {
+    "kind": "function",
+    "name": "secho",
+    "line": 780,
+    "args": [
+     "message",
+     "file",
+     "nl",
+     "err",
+     "color"
+    ]
+   },
+   {
+    "kind": "function",
+    "name": "edit",
+    "line": 815,
+    "args": [
+     "text",
+     "editor",
+     "env",
+     "require_save",
+     "extension"
+    ]
+   },
+   {
+    "kind": "function",
+    "name": "edit",
+    "line": 825,
+    "args": [
+     "text",
+     "editor",
+     "env",
+     "require_save",
+     "extension"
+    ]
+   },
+   {
+    "kind": "function",
+    "name": "edit",
+    "line": 835,
+    "args": [
+     "text",
+     "editor",
+     "env",
+     "require_save",
+     "extension",
+     "filename"
+    ]
+   },
+   {
+    "kind": "function",
+    "name": "edit",
+    "line": 848,
+    "args": [
+     "text",
+     "editor",
+     "env",
+     "require_save",
+     "extension",
+     "filename"
+    ]
+   },
+   {
+    "kind": "function",
+    "name": "launch",
+    "line": 923,
+    "args": [
+     "url",
+     "wait",
+     "locate"
+    ]
+   },
+   {
+    "kind": "function",
+    "name": "getchar",
+    "line": 957,
+    "args": [
+     "echo"
+    ]
+   },
+   {
+    "kind": "function",
+    "name": "raw_terminal",
+    "line": 987,
+    "args": []
+   },
+   {
+    "kind": "function",
+    "name": "pause",
+    "line": 993,
+    "args": [
+     "info",
+     "err"
+    ]
+   }
+  ]
+ },
+ "help-formatting": {
+  "file": "src/click/formatting.py",
+  "items": [
+   {
+    "kind": "function",
+    "name": "measure_table",
+    "line": 14,
+    "args": [
+     "rows"
+    ]
+   },
+   {
+    "kind": "function",
+    "name": "iter_rows",
+    "line": 24,
+    "args": [
+     "rows",
+     "col_count"
+    ]
+   },
+   {
+    "kind": "function",
+    "name": "wrap_text",
+    "line": 31,
+    "args": [
+     "text",
+     "width",
+     "initial_indent",
+     "subsequent_indent",
+     "preserve_paragraphs"
+    ]
+   },
+   {
+    "kind": "class",
+    "name": "HelpFormatter",
+    "line": 110,
+    "methods": [
+     "write",
+     "indent",
+     "dedent",
+     "write_usage",
+     "write_heading",
+     "write_paragraph",
+     "write_text",
+     "write_dl",
+     "section",
+     "indentation",
+     "getvalue"
+    ]
+   },
+   {
+    "kind": "function",
+    "name": "join_options",
+    "line": 302,
+    "args": [
+     "options"
+    ]
+   }
+  ]
+ },
+ "testing-utility": {
+  "file": "src/click/testing.py",
+  "items": [
+   {
+    "kind": "class",
+    "name": "EchoingStdin",
+    "line": 32,
+    "methods": [
+     "_echo",
+     "read",
+     "read1",
+     "readline",
+     "readlines"
+    ]
+   },
+   {
+    "kind": "class",
+    "name": "_FDCapture",
+    "line": 80,
+    "methods": [
+     "start",
+     "stop"
+    ]
+   },
+   {
+    "kind": "class",
+    "name": "BytesIOCopy",
+    "line": 117,
+    "methods": [
+     "flush",
+     "write"
+    ]
+   },
+   {
+    "kind": "class",
+    "name": "StreamMixer",
+    "line": 138,
+    "methods": []
+   },
+   {
+    "kind": "class",
+    "name": "_NamedTextIOWrapper",
+    "line": 156,
+    "methods": [
+     "close",
+     "fileno",
+     "name",
+     "mode"
+    ]
+   },
+   {
+    "kind": "function",
+    "name": "make_input_stream",
+    "line": 211,
+    "args": [
+     "input",
+     "charset"
+    ]
+   },
+   {
+    "kind": "class",
+    "name": "Result",
+    "line": 231,
+    "methods": [
+     "output",
+     "stdout",
+     "stderr"
+    ]
+   },
+   {
+    "kind": "class",
+    "name": "CliRunner",
+    "line": 317,
+    "methods": [
+     "get_default_prog_name",
+     "make_env",
+     "isolation",
+     "invoke",
+     "isolated_filesystem"
+    ]
+   }
+  ]
+ },
+ "shell-completion": {
+  "file": "src/click/shell_completion.py",
+  "items": [
+   {
+    "kind": "function",
+    "name": "shell_complete",
+    "line": 19,
+    "args": [
+     "cli",
+     "ctx_args",
+     "prog_name",
+     "complete_var",
+     "instruction"
+    ]
+   },
+   {
+    "kind": "class",
+    "name": "CompletionItem",
+    "line": 67,
+    "methods": []
+   },
+   {
+    "kind": "class",
+    "name": "_SourceVarsDict",
+    "line": 271,
+    "methods": []
+   },
+   {
+    "kind": "class",
+    "name": "ShellComplete",
+    "line": 277,
+    "methods": [
+     "func_name",
+     "source_vars",
+     "source",
+     "get_completion_args",
+     "get_completions",
+     "format_completion",
+     "complete"
+    ]
+   },
+   {
+    "kind": "class",
+    "name": "BashComplete",
+    "line": 388,
+    "methods": [
+     "_check_version",
+     "source",
+     "get_completion_args",
+     "format_completion"
+    ]
+   },
+   {
+    "kind": "class",
+    "name": "ZshComplete",
+    "line": 447,
+    "methods": [
+     "get_completion_args",
+     "format_completion"
+    ]
+   },
+   {
+    "kind": "class",
+    "name": "FishComplete",
+    "line": 479,
+    "methods": [
+     "get_completion_args",
+     "format_completion"
+    ]
+   },
+   {
+    "kind": "class",
+    "name": "PowerShellComplete",
+    "line": 516,
+    "methods": [
+     "get_completion_args",
+     "format_completion"
+    ]
+   },
+   {
+    "kind": "function",
+    "name": "add_completion_class",
+    "line": 560,
+    "args": [
+     "cls",
+     "name"
+    ]
+   },
+   {
+    "kind": "function",
+    "name": "get_completion_class",
+    "line": 581,
+    "args": [
+     "shell"
+    ]
+   },
+   {
+    "kind": "function",
+    "name": "get_completion_class",
+    "line": 583,
+    "args": [
+     "shell"
+    ]
+   },
+   {
+    "kind": "function",
+    "name": "get_completion_class",
+    "line": 585,
+    "args": [
+     "shell"
+    ]
+   },
+   {
+    "kind": "function",
+    "name": "get_completion_class",
+    "line": 587,
+    "args": [
+     "shell"
+    ]
+   },
+   {
+    "kind": "function",
+    "name": "get_completion_class",
+    "line": 588,
+    "args": [
+     "shell"
+    ]
+   },
+   {
+    "kind": "function",
+    "name": "split_arg_string",
+    "line": 598,
+    "args": [
+     "string"
+    ]
+   }
+  ]
+ }
+}
