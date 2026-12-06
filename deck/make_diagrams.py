@@ -11,7 +11,7 @@ INK, BLUE, TEAL, AMBER, GREY, WHITE = "#12263f", "#2a5bd7", "#12a594", "#f2a900"
 
 def box(ax, x, y, w, h, title, sub="", fc=BLUE, tc=WHITE):
     ax.add_patch(FancyBboxPatch((x, y), w, h, boxstyle="round,pad=0.02,rounding_size=0.12", fc=fc, ec="none"))
-    ax.text(x + w / 2, y + h * (0.62 if sub else 0.5), title, ha="center", va="center", color=tc, fontsize=15, fontweight="bold")
+    ax.text(x + w / 2, y + h * (0.62 if sub else 0.5), title, ha="center", va="center", color=tc, fontsize=11.5, fontweight="bold")
     if sub:
         ax.text(x + w / 2, y + h * 0.26, sub, ha="center", va="center", color=tc, fontsize=10.5)
 
@@ -23,7 +23,7 @@ def arrow(ax, x1, y1, x2, y2, style="-|>", color=INK, rad=0.0):
 
 def canvas(w=10, h=3.6):
     fig, ax = plt.subplots(figsize=(w, h), dpi=200)
-    ax.set_xlim(0, w); ax.set_ylim(0, h); ax.axis("off")
+    ax.set_xlim(0, w); ax.set_ylim(-0.4, h); ax.axis("off")
     return fig, ax
 
 
@@ -36,8 +36,8 @@ def flow():
         box(ax, x, 1.1, 2.2, 1.5, t, s, c); x += 2.45
     for i in range(3):
         arrow(ax, 0.15 + 2.2 + 2.45 * i + 0.03, 1.85, 0.15 + 2.45 * (i + 1) - 0.03, 1.85)
-    arrow(ax, 8.0, 1.05, 3.5, 1.05, color=AMBER, rad=-0.35)
-    ax.text(5.75, 0.25, "repair loop: failures go back to the model (max 3 tries)", ha="center", color=AMBER, fontsize=12, fontweight="bold")
+    arrow(ax, 8.0, 1.05, 3.5, 1.05, color=AMBER, rad=-0.25)
+    ax.text(5.75, -0.15, "repair loop: failures go back to the model (max 3 tries)", ha="center", color=AMBER, fontsize=12, fontweight="bold")
     ax.text(5, 3.1, "SeamForge: one reusable strategy, 5 distinct validated tasks", ha="center", color=INK, fontsize=14, fontweight="bold")
     fig.savefig(OUT / "flow.png", bbox_inches="tight", facecolor=WHITE); plt.close(fig)
 

@@ -4,6 +4,7 @@
  "tests/_feature/test_feature.py::test_ansi_width_ignored_and_stripped",
  "tests/_feature/test_feature.py::test_basic_with_headers",
  "tests/_feature/test_feature.py::test_centre_extra_space_goes_right",
+ "tests/_feature/test_feature.py::test_default_goes_to_stdout",
  "tests/_feature/test_feature.py::test_empty_cases",
  "tests/_feature/test_feature.py::test_err_flag",
  "tests/_feature/test_feature.py::test_gap_and_separator",

@@ -54,11 +54,25 @@ def scorecard_png():
     fig.savefig(ASSETS / "scorecard.png", bbox_inches="tight", facecolor="white"); plt.close(fig)
 
 
+def terminal_png():
+    t = TASKS["duration-type"]
+    n, o = t["nop_detail"], t["oracle_detail"]
+    lines = ["$ harbor run -p tasks/duration-type -a nop -k 1",
+             f"  reward {n['reward']}   feature tests passed {n['f2p_passed']}/{n['f2p_total']}   regression failures {n['p2p_failed_count']}",
+             "$ harbor run -p tasks/duration-type -a oracle -k 1",
+             f"  reward {o['reward']}   feature tests passed {o['f2p_passed']}/{o['f2p_total']}   regression failures {o['p2p_failed_count']}"]
+    fig, ax = plt.subplots(figsize=(5.6, 1.9), dpi=200)
+    ax.set_facecolor("#0e1726"); fig.patch.set_facecolor("#0e1726"); ax.axis("off")
+    for k, l in enumerate(lines):
+        ax.text(0.02, 0.88 - k * 0.27, l, color="#9fe3c8" if k % 2 else "#e8edf5", family="monospace", fontsize=8.2, transform=ax.transAxes)
+    fig.savefig(ASSETS / "terminal.png", bbox_inches="tight", facecolor=fig.get_facecolor()); plt.close(fig)
+
+
 def matrix_png():
     ids = list(TASKS)
     fig, ax = plt.subplots(figsize=(4.4, 3.0), dpi=200)
     data = [[(-1 if a == b else CM[a][b]) for b in ids] for a in ids]
-    ax.imshow([[0 if v <= 0 else 1 for v in r] for r in data], cmap="RdYlGn_r", vmin=0, vmax=1)
+    ax.imshow([[0 if v <= 0 else 1 for v in r] for r in data], cmap="Greens", vmin=0, vmax=3)
     for i, r in enumerate(data):
         for j, v in enumerate(r):
             ax.text(j, i, "-" if v < 0 else str(v), ha="center", va="center", fontsize=11, fontweight="bold")
@@ -108,6 +122,7 @@ def notes(slide, s):
 
 def build():
     scorecard_png()
+    terminal_png()
     if CM:
         matrix_png()
     prs = Presentation(HERE / "template.pptx")
@@ -124,7 +139,7 @@ def build():
             elif t.startswith("Team Leader"):
                 r.text = "Team Leader Name :  [YOUR NAME]"
             elif t.startswith("Problem Statement"):
-                r.text = "Track 1 Coding Task Factory: validated feature tasks from pallets/click"
+                r.text = "Problem Statement :  Track 1 Coding Task Factory, pallets/click"
                 r.font.size = Pt(15)
     notes(S[0], "SeamForge turns a pinned repository into validated, Harbor-native feature tasks. Fill team name and leader before exporting.")
 
@@ -144,9 +159,9 @@ def build():
     # 3 opportunity
     wipe(S[2])
     text(S[2], 0.45, 0.85, 9.1, 0.5, ["Opportunity"], size=16, bold_first=True)
-    text(S[2], 0.45, 1.4, 2.9, 3.6, ["How is it different?", "Others hand-write tasks or replay upstream commits (leaks into training data). We synthesise NEW features absent from upstream and prove it."], size=13, bold_first=True)
-    text(S[2], 3.55, 1.4, 2.9, 3.6, ["How does it solve it?", "One strategy, many tasks: seam families give distinct behaviour. Every task is executed, not trusted."], size=13, bold_first=True)
-    text(S[2], 6.65, 1.4, 2.9, 3.6, ["USP", "A scorecard per task: nop, oracle, regression guard, mutation kill rate, cross-task matrix, upstream-novelty check."], size=13, bold_first=True)
+    text(S[2], 0.45, 1.4, 2.9, 3.6, ["How is it different?", "Others hand-write tasks or replay upstream commits (leaks into training data). We synthesise NEW features absent from upstream and prove it."], size=15, bold_first=True)
+    text(S[2], 3.55, 1.4, 2.9, 3.6, ["How does it solve it?", "One strategy, many tasks: seam families give distinct behaviour. Every task is executed, not trusted."], size=15, bold_first=True)
+    text(S[2], 6.65, 1.4, 2.9, 3.6, ["USP", "A scorecard per task: nop, oracle, regression guard, mutation kill rate, cross-task matrix, upstream-novelty check."], size=15, bold_first=True)
     notes(S[2], "Three questions from the template, answered in one breath each. The USP is the evidence: the pipeline measures task validity instead of asserting it.")
 
     # 4 features
@@ -158,8 +173,9 @@ def build():
         "Patches built by git diff, never hand-formatted",
         "Harbor package: nop and oracle checked",
         "Mutation testing of the reference patch",
-        "Cross-task matrix proves real variation"], size=14, bullet=True)
-    pic(S[3], ASSETS / "flow.png", 5.6, 1.5, w=4.2)
+        "Cross-task matrix proves real variation"], size=16, bullet=True)
+    pic(S[3], ASSETS / "terminal.png", 5.3, 1.6, w=4.4)
+    text(S[3], 5.3, 3.3, 4.4, 1.2, ["Real Harbor output for one task: the baseline scores 0, the reference solution scores 1."], size=13)
     notes(S[3], "Six features, each of which maps to a judging criterion: repeatability, validity, quality and variation.")
 
     # 5 process flow
@@ -171,29 +187,29 @@ def build():
     # 6 task package
     wipe(S[5])
     text(S[5], 0.45, 0.85, 9, 0.5, ["What a generated task looks like (Harbor layout)"], size=16, bold_first=True)
-    text(S[5], 0.5, 1.45, 3.6, 3.7, ["tasks/duration-type/", "  instruction.md   (only file the solver sees)", "  task.toml        (base_commit)", "  environment/Dockerfile", "  solution/solution.patch", "  tests/fail_to_pass.json", "  tests/pass_to_pass.json", "  tests/test.sh, grade.py"], size=12)
-    pic(S[5], ASSETS / "scorecard.png", 3.9, 1.55, w=5.9)
+    text(S[5], 0.4, 1.45, 2.9, 3.7, ["tasks/duration-type/", "  instruction.md", "  task.toml (base_commit)", "  environment/Dockerfile", "  solution/solution.patch", "  tests/fail_to_pass.json", "  tests/pass_to_pass.json", "  tests/test.sh, grade.py"], size=13)
+    pic(S[5], ASSETS / "scorecard.png", 3.35, 1.55, w=6.5)
     notes(S[5], "Every task is a plain Harbor package. The scorecard on the right is generated by the pipeline, not typed in.")
 
     # 7 architecture
     wipe(S[6])
     text(S[6], 0.45, 0.85, 9, 0.5, ["Architecture"], size=16, bold_first=True)
-    pic(S[6], ASSETS / "arch.png", 0.7, 1.45, w=8.6)
+    pic(S[6], ASSETS / "arch.png", 0.4, 1.4, w=9.2)
     notes(S[6], "All pipeline code is standard-library Python. Docker and Harbor do the execution; the LLM is a swappable backend.")
 
     # 8 technologies
     wipe(S[7])
     text(S[7], 0.45, 0.85, 9, 0.5, ["Technologies"], size=16, bold_first=True)
-    text(S[7], 0.5, 1.45, 4.5, 3.8, ["Harbor 0.25.0 (task format, nop/oracle)", "Docker, python:3.12-slim", "pytest, git diff-built patches", "Python 3.12 stdlib pipeline"], size=15, bullet=True)
-    text(S[7], 5.1, 1.45, 4.5, 3.8, ["Gemini API (free tier) or Claude CLI as the generator", "Claude Sonnet 5.5 authored the 5 sample drafts", "python-pptx, matplotlib for this deck"], size=15, bullet=True)
+    text(S[7], 0.5, 1.45, 4.5, 3.8, ["Harbor 0.25.0 (task format, nop/oracle)", "Docker, python:3.12-slim", "pytest, git diff-built patches", "Python 3.12 stdlib pipeline"], size=18, bullet=True)
+    text(S[7], 5.1, 1.45, 4.5, 3.8, ["Gemini API (free tier) or Claude CLI as the generator", "Claude Sonnet 5.5 authored the 5 sample drafts", "python-pptx, matplotlib for this deck"], size=18, bullet=True)
     notes(S[7], "Everything is declared: models used for the sample tasks and the optional generator backends.")
 
     # 9 cost
     wipe(S[8])
     text(S[8], 0.45, 0.85, 9, 0.5, ["Estimated cost"], size=16, bold_first=True)
     text(S[8], 0.5, 1.45, 9, 3.8, ["Generation: one LLM call per task plus up to two repairs; fits a free Gemini tier.",
-                                   "Validation: no model calls at all, just Docker (about 6 minutes per task here).",
-                                   "Runs on a laptop; no GPU, no paid infrastructure."], size=16, bullet=True)
+                                   "Validation: no model calls at all, just Docker (about 5 minutes per task here).",
+                                   "Runs on a laptop; no GPU, no paid infrastructure."], size=18, bullet=True)
     notes(S[8], "Validation, the expensive part to trust, costs only compute time on a laptop.")
 
     # 10 results

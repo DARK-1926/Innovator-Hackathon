@@ -1,0 +1,15 @@
+{
+    "task": {
+        "path": "D:\\innodata-hack\\tasks\\command-aliases"
+    },
+    "trial_name": "command-aliases__aZsican",
+    "trials_dir": "D:\\innodata-hack\\evidence\\harbor\\command-aliases-nop\\2026-12-06__15-38-11",
+    "agent": {
+        "name": "nop"
+    },
+    "environment": {
+        "type": "docker",
+        "delete": false
+    },
+    "job_id": "1f981934-cfe3-4284-a544-66c130dcab84"
+}

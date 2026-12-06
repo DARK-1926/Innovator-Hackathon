@@ -1,0 +1,12 @@
+{
+    "task": {
+        "path": "D:\\innodata-hack\\tasks\\echo-table"
+    },
+    "trial_name": "echo-table__gEhoCYM",
+    "trials_dir": "D:\\innodata-hack\\evidence\\harbor\\echo-table-oracle\\2026-12-06__15-44-23",
+    "environment": {
+        "type": "docker",
+        "delete": false
+    },
+    "job_id": "d8bd5846-f8ee-4aab-84ee-87ec83e15c66"
+}

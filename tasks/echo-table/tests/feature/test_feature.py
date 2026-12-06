@@ -78,3 +78,9 @@ def test_err_flag(capsys):
     click.echo_table([["a", "b"]], err=True)
     captured = capsys.readouterr()
     assert captured.out == "" and captured.err == "a  b\n"
+
+
+def test_default_goes_to_stdout(capsys):
+    click.echo_table([["a", "b"]])
+    captured = capsys.readouterr()
+    assert captured.out == "a  b\n" and captured.err == ""

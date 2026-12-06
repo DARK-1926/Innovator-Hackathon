@@ -1,0 +1,15 @@
+{
+    "task": {
+        "path": "D:\\innodata-hack\\tasks\\help-groups"
+    },
+    "trial_name": "help-groups__jScUhTa",
+    "trials_dir": "D:\\innodata-hack\\evidence\\harbor\\help-groups-nop\\2026-12-06__15-45-28",
+    "agent": {
+        "name": "nop"
+    },
+    "environment": {
+        "type": "docker",
+        "delete": false
+    },
+    "job_id": "c0fd74d9-cfd1-4101-878f-4254afb13fb4"
+}
