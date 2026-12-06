@@ -1,0 +1,13 @@
+[
+ "tests/_feature/test_feature.py::test_confirm_recorded",
+ "tests/_feature/test_feature.py::test_default_in_prompt_text",
+ "tests/_feature/test_feature.py::test_each_invoke_has_its_own_list",
+ "tests/_feature/test_feature.py::test_has_prompt",
+ "tests/_feature/test_feature.py::test_has_prompt_empty",
+ "tests/_feature/test_feature.py::test_mutating_result_prompts_does_not_leak",
+ "tests/_feature/test_feature.py::test_no_prompts_gives_empty_list",
+ "tests/_feature/test_feature.py::test_order_with_hidden_prompt",
+ "tests/_feature/test_feature.py::test_prompt_recorded_on_abort_when_input_exhausted",
+ "tests/_feature/test_feature.py::test_result_constructor_prompts_argument",
+ "tests/_feature/test_feature.py::test_simple_prompt_recorded"
+]
