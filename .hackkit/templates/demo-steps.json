@@ -1,0 +1,18 @@
+{
+  "baseUrl": "http://localhost:3000",
+  "start": "npm run dev",
+  "viewport": { "width": 1920, "height": 1080 },
+  "viewports": [{ "width": 1440, "height": 900 }, { "width": 390, "height": 844 }],
+  "steps": [
+    { "caption": "Priya spends 3 hours every Monday chasing unpaid invoices.", "wait": 2500 },
+    { "goto": "/" },
+    { "caption": null },
+    { "fill": "#email", "text": "priya@example.com" },
+    { "click": "text=Analyse" },
+    { "waitFor": "text=overdue", "timeout": 60000 },
+    { "caption": "In 4 seconds she knows exactly who to call.", "wait": 2500 },
+    { "scroll": 800 },
+    { "screenshot": "hero-result" },
+    { "pause": 1500 }
+  ]
+}
